@@ -60,10 +60,10 @@ public interface EngineClock {
      * the message is also replicated for parallel processing on the backup, the backup will receive the same 
      * time when invoking this method thus ensuring identical processing. If this method is called on an engine 
      * operating in state replication mode or called from outside a message processor, then this method will 
-     * return the value returned by {@link UtlTime#now()}.
-     * 
-     * @return The current time in milliseconds. 
-     * @see AepEngine#getEngineTime()
+     * return the value returned by {@link UtlTime#nowInMicros()}.
+     *
+     * @return The current time in microseconds since the epoch.
+     * @see AepEngine#getEngineTimeMicros()
      * @see UtlTime#nowInMicros()
      */
     public long getTimeMicros();

@@ -62,8 +62,8 @@ public interface EngineClock {
      * operating in state replication mode or called from outside a message processor, then this method will 
      * return the value returned by {@link UtlTime#nowSinceEpoch()}.
      * 
-     * @return The current time in milliseconds. 
-     * @see AepEngine#getEngineTime()
+     * @return The current time in microseconds since the epoch.
+     * @see AepEngine#getEngineTimeMicros()
      * @see UtlTime#nowSinceEpoch()
      */
     public long getTimeMicros();
